@@ -5,7 +5,7 @@ entries:
       category: Monitoring
     apiVersion: v2
     appVersion: 1.321.3
-    created: "2026-12-02T21:20:48.644894-05:00"
+    created: "2026-12-21T16:13:44.127735-08:00"
     dependencies:
     - alias: daemonset
       name: opentelemetry-collector
@@ -18,7 +18,7 @@ entries:
     description: 'Instana''s Distributed OpenTelemetry (IDOT) chart for Kubernetes
       monitoring. Deploys OpenTelemetry collectors in both DaemonSet and StatefulSet
       modes to collect metrics, traces, and logs from Kubernetes clusters. '
-    digest: cb595e03977b1ad0e697cb0fdbd9e3cb3cd3e197ce36c44865ec964861bcb2b6
+    digest: 5ca9c89547e313afb3d7863a39bd47c5141fb4acded0ba2dff05a0ce3d7eda51
     home: https://www.ibm.com/docs/en/instana-observability
     keywords:
     - monitoring
@@ -726,7 +726,7 @@ entries:
       category: Monitoring
     apiVersion: v2
     appVersion: 1.321.3
-    created: "2026-12-02T21:20:48.650474-05:00"
+    created: "2026-12-21T16:13:44.132231-08:00"
     dependencies:
     - name: opentelemetry-operator
       repository: https://open-telemetry.github.io/opentelemetry-helm-charts
@@ -735,7 +735,7 @@ entries:
       monitoring with OpenTelemetry Operator. Deploys OpenTelemetry collectors in
       both DaemonSet and StatefulSet modes to collect metrics, traces, and logs from
       Kubernetes clusters using the OpenTelemetry Operator. '
-    digest: 0c209bd232ad6441e4848e0195a70e0036429f7503601aa5c706e14a7489e5c5
+    digest: 39220220bdd80182b3bd6f1edeb0b6f158ca88a4fb8dc2263b0409b6f32dbc62
     home: https://www.ibm.com/docs/en/instana-observability
     keywords:
     - monitoring
@@ -1318,4 +1318,4 @@ entries:
     urls:
     - https://github.com/instana/instana-otel-collector/releases/download/v1.310.0/instana-otel-collector-chart-operator-1.310.0.tgz
     version: 1.310.0
-generated: "2026-12-02T21:20:48.640335-05:00"
+generated: "2026-12-21T16:13:44.123946-08:00"
